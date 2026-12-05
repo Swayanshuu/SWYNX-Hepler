@@ -119,7 +119,7 @@
   "sourceCode": "https://github.com/Swayanshuu/EventDock",
   "documentation": "https://github.com/Swayanshuu/EventDock/blob/main/README.md",
   "deployment": "Spring Boot API + Flutter Web Dashboard",
-  "status": "In Development",
+  "status": "Online",
   "architecture": "Modular Monolith",
   "database": "PostgreSQL (Supabase)",
   "authentication": "Firebase Authentication + Project API Keys",
